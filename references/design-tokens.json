@@ -1,0 +1,71 @@
+{
+  "name": "Liquid Glass Design",
+  "version": "1.0.0",
+  "color": {
+    "light": {
+      "base": { "$type": "color", "$value": "oklch(0.89 0.004 260)" },
+      "ink": { "$type": "color", "$value": "oklch(0.20 0.030 255)" },
+      "inkSoft": { "$type": "color", "$value": "oklch(0.37 0.025 250)" },
+      "backdropTop": { "$type": "color", "$value": "oklch(0.96 0.005 260)" },
+      "backdropMiddle": { "$type": "color", "$value": "oklch(0.83 0.018 250)" },
+      "backdropBottom": { "$type": "color", "$value": "oklch(0.76 0.025 215)" },
+      "glassFill": { "$type": "color", "$value": "oklch(1 0 0 / 0.20)" },
+      "glassEdge": { "$type": "color", "$value": "oklch(1 0 0 / 0.75)" },
+      "success": { "$type": "color", "$value": "oklch(0.58 0.14 155)" },
+      "warning": { "$type": "color", "$value": "oklch(0.62 0.19 45)" }
+    },
+    "dark": {
+      "base": { "$type": "color", "$value": "oklch(0.19 0.008 240)" },
+      "ink": { "$type": "color", "$value": "oklch(0.95 0.006 220)" },
+      "inkSoft": { "$type": "color", "$value": "oklch(0.77 0.014 220)" },
+      "backdropTop": { "$type": "color", "$value": "oklch(0.18 0.005 240)" },
+      "backdropMiddle": { "$type": "color", "$value": "oklch(0.27 0.014 230)" },
+      "backdropBottom": { "$type": "color", "$value": "oklch(0.31 0.025 185)" },
+      "glassFill": { "$type": "color", "$value": "oklch(0.32 0.012 235 / 0.62)" },
+      "glassEdge": { "$type": "color", "$value": "oklch(0.90 0.015 220 / 0.18)" },
+      "success": { "$type": "color", "$value": "oklch(0.78 0.105 160)" },
+      "warning": { "$type": "color", "$value": "oklch(0.80 0.10 75)" }
+    }
+  },
+  "typography": {
+    "display": { "$type": "fontFamily", "$value": "Source Serif 4, Georgia, serif" },
+    "body": { "$type": "fontFamily", "$value": "Montserrat, Arial, sans-serif" },
+    "displayTracking": { "$type": "dimension", "$value": "0em" },
+    "bodyWeights": { "$value": [300, 400, 500, 600, 700] },
+    "scale": {
+      "hero": { "$type": "dimension", "$value": "64px" },
+      "page": { "$type": "dimension", "$value": "40px" },
+      "section": { "$type": "dimension", "$value": "28px" },
+      "bodyLarge": { "$type": "dimension", "$value": "18px" },
+      "body": { "$type": "dimension", "$value": "16px" },
+      "label": { "$type": "dimension", "$value": "13px" }
+    }
+  },
+  "geometry": {
+    "radiusCard": { "$type": "dimension", "$value": "26px" },
+    "radiusPanel": { "$type": "dimension", "$value": "36px" },
+    "radiusControl": { "$type": "dimension", "$value": "999px" },
+    "spaceUnit": { "$type": "dimension", "$value": "4px" },
+    "cardPadding": { "$type": "dimension", "$value": "24px" },
+    "pagePadding": { "$type": "dimension", "$value": "24px" }
+  },
+  "material": {
+    "blur": { "$type": "dimension", "$value": "16px" },
+    "saturation": { "$type": "number", "$value": 1.6 },
+    "borderWidth": { "$type": "dimension", "$value": "1px" },
+    "shadow": { "$type": "shadow", "$value": { "offsetX": "0px", "offsetY": "24px", "blur": "50px", "spread": "-24px", "color": "oklch(0.30 0.05 255 / 0.18)" } }
+  },
+  "motion": {
+    "press": { "$value": { "type": "spring", "duration": 0.48, "bounce": 0.08 } },
+    "layout": { "$value": { "type": "spring", "duration": 0.78, "bounce": 0.035 } },
+    "fade": { "$value": { "type": "tween", "duration": 0.32, "ease": [0.22, 1, 0.36, 1] } },
+    "pressScale": { "$type": "number", "$value": 0.982 },
+    "hoverScale": { "$type": "number", "$value": 1.012 }
+  },
+  "icon": {
+    "grid": { "$type": "dimension", "$value": "24px" },
+    "stroke": { "$type": "dimension", "$value": "1.75px" },
+    "cornerRadius": { "$type": "dimension", "$value": "2px" },
+    "minimumSize": { "$type": "dimension", "$value": "16px" }
+  }
+}

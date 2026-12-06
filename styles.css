@@ -1,0 +1,95 @@
+/* Liquid Glass Design — framework-neutral reference primitives. */
+:root {
+  color-scheme: light;
+  --lg-base: oklch(0.89 0.004 260);
+  --lg-ink: oklch(0.20 0.030 255);
+  --lg-ink-soft: oklch(0.37 0.025 250);
+  --lg-backdrop-top: oklch(0.96 0.005 260);
+  --lg-backdrop-middle: oklch(0.83 0.018 250);
+  --lg-backdrop-bottom: oklch(0.76 0.025 215);
+  --lg-glass-fill: oklch(1 0 0 / 0.20);
+  --lg-glass-fallback: oklch(0.90 0.008 240);
+  --lg-glass-edge: oklch(1 0 0 / 0.75);
+  --lg-success: oklch(0.58 0.14 155);
+  --lg-warning: oklch(0.62 0.19 45);
+  --lg-shadow: 0 24px 50px -24px oklch(0.30 0.05 255 / 0.18);
+  --lg-font-display: "Source Serif 4", Georgia, serif;
+  --lg-font-body: "Montserrat", Arial, sans-serif;
+  --lg-radius-card: 26px;
+  --lg-radius-panel: 36px;
+  --lg-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root.dark,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --lg-base: oklch(0.19 0.008 240);
+  --lg-ink: oklch(0.95 0.006 220);
+  --lg-ink-soft: oklch(0.77 0.014 220);
+  --lg-backdrop-top: oklch(0.18 0.005 240);
+  --lg-backdrop-middle: oklch(0.27 0.014 230);
+  --lg-backdrop-bottom: oklch(0.31 0.025 185);
+  --lg-glass-fill: oklch(0.32 0.012 235 / 0.62);
+  --lg-glass-fallback: oklch(0.27 0.012 235);
+  --lg-glass-edge: oklch(0.90 0.015 220 / 0.18);
+  --lg-success: oklch(0.78 0.105 160);
+  --lg-warning: oklch(0.80 0.10 75);
+  --lg-shadow: 0 22px 50px -24px oklch(0 0 0 / 0.60);
+}
+
+.liquid-glass-page {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--lg-ink);
+  font-family: var(--lg-font-body);
+  background:
+    radial-gradient(70% 60% at 15% 0%, var(--lg-backdrop-top), transparent 75%),
+    linear-gradient(155deg, var(--lg-backdrop-top), var(--lg-backdrop-middle) 52%, var(--lg-backdrop-bottom));
+}
+
+.liquid-glass {
+  position: relative;
+  color: var(--lg-ink);
+  background: var(--lg-glass-fill);
+  border: 1px solid var(--lg-glass-edge);
+  border-radius: var(--lg-radius-card);
+  box-shadow: var(--lg-shadow), inset 0 1px 1px oklch(1 0 0 / 0.22);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+}
+
+.liquid-glass-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 12px 22px;
+  color: var(--lg-ink);
+  font: 600 15px var(--lg-font-body);
+  background: var(--lg-glass-fill);
+  border: 1px solid var(--lg-glass-edge);
+  border-radius: 999px;
+  box-shadow: var(--lg-shadow), inset 0 1px 1px oklch(1 0 0 / 0.24);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  cursor: pointer;
+  transition: transform 480ms var(--lg-ease), box-shadow 320ms var(--lg-ease);
+}
+
+.liquid-glass-button:hover { transform: scale(1.012); }
+.liquid-glass-button:active { transform: scale(0.982); }
+.liquid-glass-button:focus-visible { outline: 2px solid var(--lg-ink-soft); outline-offset: 3px; }
+.liquid-glass-title { margin: 0; font-family: var(--lg-font-display); font-weight: 500; }
+.liquid-glass-label { color: var(--lg-ink-soft); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .liquid-glass,
+  .liquid-glass-button { background: var(--lg-glass-fallback); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-glass-button { transition: none; }
+  .liquid-glass-button:hover,
+  .liquid-glass-button:active { transform: none; }
+}
