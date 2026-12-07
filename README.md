@@ -4,6 +4,36 @@ A reusable, AI-ready design reference for creating interfaces, icons, presentati
 
 The package is organized as a Claude Skill, but its Markdown rules, JSON tokens, CSS variables, and reference images are tool-neutral. It teaches a visual language rather than distributing a specific application.
 
+## Glass UI Close-Ups
+
+Captured from a working real-estate dashboard in anonymized demo mode. Names and branding are fictional; these images illustrate the material, typography, and hierarchy—not a bundled application.
+
+### Frosted Controls
+
+![Close-up of translucent pill controls with bright edge reflections and soft shadows](assets/images/glass-controls-light.png)
+
+Rounded edges, layered reflections, and restrained shadows give small controls a tactile glass finish.
+
+### Light Glass Surfaces
+
+![Budget chart on a pale frosted panel with the residential background visible through the lower edge](assets/images/glass-budget-light.png)
+
+A fine perimeter highlight and translucent surface separate the chart from the scene without hiding the background.
+
+### The Same Material, Two Themes
+
+| Light | Dark |
+| --- | --- |
+| ![Light-theme spending panel with a monochrome ring chart](assets/images/glass-spending-light.png) | ![Dark-theme spending panel with silver chart segments](assets/images/glass-spending-dark.png) |
+
+The layout stays consistent while surface depth, chart contrast, and text tones adapt to the theme.
+
+### Dark Glass & Accent Color
+
+![Dark frosted evidence panel with a mint metric, comparison bars, and a reflective action control](assets/images/glass-evidence-dark.png)
+
+A single mint accent focuses the metric; the surrounding panel and action remain quiet and translucent.
+
 ## What Is Included
 
 - `SKILL.md` — retrieval description and concise instructions for an AI agent.
